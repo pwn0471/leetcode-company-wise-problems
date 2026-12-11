@@ -1,6 +1,6 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
 EASY,Count Subarrays of Length Three With a Condition,100.0,0.006098575402709904,https://leetcode.com/problems/count-subarrays-of-length-three-with-a-condition,Array
-EASY,Two Sum,94.5,0.00580361930498598,https://leetcode.com/problems/two-sum,"Array, Hash Table"
+DONE, EASY,Two Sum,94.5,0.00580361930498598,https://leetcode.com/problems/two-sum,"Array, Hash Table"
 EASY,Palindrome Number,89.3,0.006104360133264108,https://leetcode.com/problems/palindrome-number,Math
 MEDIUM,Longest Substring Without Repeating Characters,87.2,0.004001908752909742,https://leetcode.com/problems/longest-substring-without-repeating-characters,"Hash Table, String, Sliding Window"
 MEDIUM,Longest Palindromic Substring,85.0,0.003886672341268769,https://leetcode.com/problems/longest-palindromic-substring,"Two Pointers, String, Dynamic Programming, Manacher"
